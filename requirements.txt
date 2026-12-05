@@ -1,0 +1,10 @@
+streamlit
+streamlit-option-menu
+opencv-python-headless
+numpy
+scikit-learn
+pandas
+plotly
+fpdf
+joblib
+pillow
